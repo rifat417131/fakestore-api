@@ -1,0 +1,616 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+      "price": 109.95,
+      "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": 2,
+      "title": "Sample Men'S Clothing Product 1",
+      "price": 10.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/70abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 100
+      }
+    },
+    {
+      "id": 3,
+      "title": "Sample Women'S Clothing Product 2",
+      "price": 13.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/71abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 103
+      }
+    },
+    {
+      "id": 4,
+      "title": "Sample Jewelery Product 3",
+      "price": 17.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/72abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 106
+      }
+    },
+    {
+      "id": 5,
+      "title": "Sample Men'S Clothing Product 4",
+      "price": 20.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/73abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 109
+      }
+    },
+    {
+      "id": 6,
+      "title": "Sample Women'S Clothing Product 5",
+      "price": 24.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/74abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 112
+      }
+    },
+    {
+      "id": 7,
+      "title": "Sample Jewelery Product 6",
+      "price": 27.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/75abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 115
+      }
+    },
+    {
+      "id": 8,
+      "title": "Sample Men'S Clothing Product 7",
+      "price": 31.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/76abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 118
+      }
+    },
+    {
+      "id": 9,
+      "title": "Sample Women'S Clothing Product 8",
+      "price": 34.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/77abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 121
+      }
+    },
+    {
+      "id": 10,
+      "title": "Sample Jewelery Product 9",
+      "price": 38.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/78abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 124
+      }
+    },
+    {
+      "id": 11,
+      "title": "Sample Men'S Clothing Product 10",
+      "price": 41.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/79abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 127
+      }
+    },
+    {
+      "id": 12,
+      "title": "Sample Women'S Clothing Product 11",
+      "price": 45.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/80abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 130
+      }
+    },
+    {
+      "id": 13,
+      "title": "Sample Jewelery Product 12",
+      "price": 48.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/81abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 133
+      }
+    },
+    {
+      "id": 14,
+      "title": "Sample Men'S Clothing Product 13",
+      "price": 52.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/82abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 136
+      }
+    },
+    {
+      "id": 15,
+      "title": "Sample Women'S Clothing Product 14",
+      "price": 55.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/83abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 139
+      }
+    },
+    {
+      "id": 16,
+      "title": "Sample Jewelery Product 15",
+      "price": 59.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/84abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 142
+      }
+    },
+    {
+      "id": 17,
+      "title": "Sample Men'S Clothing Product 16",
+      "price": 62.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/85abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 145
+      }
+    },
+    {
+      "id": 18,
+      "title": "Sample Women'S Clothing Product 17",
+      "price": 66.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/86abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 148
+      }
+    },
+    {
+      "id": 19,
+      "title": "Sample Jewelery Product 18",
+      "price": 69.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/87abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 151
+      }
+    },
+    {
+      "id": 20,
+      "title": "Sample Men'S Clothing Product 19",
+      "price": 73.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/88abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 154
+      }
+    },
+    {
+      "id": 21,
+      "title": "Sample Women'S Clothing Product 20",
+      "price": 76.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/89abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 157
+      }
+    },
+    {
+      "id": 22,
+      "title": "Sample Jewelery Product 21",
+      "price": 80.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/90abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 160
+      }
+    },
+    {
+      "id": 23,
+      "title": "Sample Men'S Clothing Product 22",
+      "price": 83.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/91abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 163
+      }
+    },
+    {
+      "id": 24,
+      "title": "Sample Women'S Clothing Product 23",
+      "price": 87.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/92abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 166
+      }
+    },
+    {
+      "id": 25,
+      "title": "Sample Jewelery Product 24",
+      "price": 90.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/93abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 169
+      }
+    },
+    {
+      "id": 26,
+      "title": "Sample Men'S Clothing Product 25",
+      "price": 94.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/94abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 172
+      }
+    },
+    {
+      "id": 27,
+      "title": "Sample Women'S Clothing Product 26",
+      "price": 97.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/95abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 175
+      }
+    },
+    {
+      "id": 28,
+      "title": "Sample Jewelery Product 27",
+      "price": 101.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/96abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 178
+      }
+    },
+    {
+      "id": 29,
+      "title": "Sample Men'S Clothing Product 28",
+      "price": 104.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/97abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 181
+      }
+    },
+    {
+      "id": 30,
+      "title": "Sample Women'S Clothing Product 29",
+      "price": 108.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/98abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 184
+      }
+    },
+    {
+      "id": 31,
+      "title": "Sample Jewelery Product 30",
+      "price": 111.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/99abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 187
+      }
+    },
+    {
+      "id": 32,
+      "title": "Sample Men'S Clothing Product 31",
+      "price": 115.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/100abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 190
+      }
+    },
+    {
+      "id": 33,
+      "title": "Sample Women'S Clothing Product 32",
+      "price": 118.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/101abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 193
+      }
+    },
+    {
+      "id": 34,
+      "title": "Sample Jewelery Product 33",
+      "price": 122.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/102abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 196
+      }
+    },
+    {
+      "id": 35,
+      "title": "Sample Men'S Clothing Product 34",
+      "price": 125.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/103abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 199
+      }
+    },
+    {
+      "id": 36,
+      "title": "Sample Women'S Clothing Product 35",
+      "price": 129.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/104abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 202
+      }
+    },
+    {
+      "id": 37,
+      "title": "Sample Jewelery Product 36",
+      "price": 132.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/105abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 205
+      }
+    },
+    {
+      "id": 38,
+      "title": "Sample Men'S Clothing Product 37",
+      "price": 136.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/106abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 208
+      }
+    },
+    {
+      "id": 39,
+      "title": "Sample Women'S Clothing Product 38",
+      "price": 139.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/107abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 211
+      }
+    },
+    {
+      "id": 40,
+      "title": "Sample Jewelery Product 39",
+      "price": 143.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/108abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 214
+      }
+    },
+    {
+      "id": 41,
+      "title": "Sample Men'S Clothing Product 40",
+      "price": 146.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/109abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 217
+      }
+    },
+    {
+      "id": 42,
+      "title": "Sample Women'S Clothing Product 41",
+      "price": 150.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/110abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 220
+      }
+    },
+    {
+      "id": 43,
+      "title": "Sample Jewelery Product 42",
+      "price": 153.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/111abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 223
+      }
+    },
+    {
+      "id": 44,
+      "title": "Sample Men'S Clothing Product 43",
+      "price": 157.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/112abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 226
+      }
+    },
+    {
+      "id": 45,
+      "title": "Sample Women'S Clothing Product 44",
+      "price": 160.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/113abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 229
+      }
+    },
+    {
+      "id": 46,
+      "title": "Sample Jewelery Product 45",
+      "price": 164.0,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/114abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 232
+      }
+    },
+    {
+      "id": 47,
+      "title": "Sample Men'S Clothing Product 46",
+      "price": 167.5,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/115abc_t.png",
+      "rating": {
+        "rate": 2.5,
+        "count": 235
+      }
+    },
+    {
+      "id": 48,
+      "title": "Sample Women'S Clothing Product 47",
+      "price": 171.0,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/116abc_t.png",
+      "rating": {
+        "rate": 3.0,
+        "count": 238
+      }
+    },
+    {
+      "id": 49,
+      "title": "Sample Jewelery Product 48",
+      "price": 174.5,
+      "description": "This is a new jewelery product generated for demo purpose.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/117abc_t.png",
+      "rating": {
+        "rate": 3.5,
+        "count": 241
+      }
+    },
+    {
+      "id": 50,
+      "title": "Sample Men'S Clothing Product 49",
+      "price": 178.0,
+      "description": "This is a new men's clothing product generated for demo purpose.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/118abc_t.png",
+      "rating": {
+        "rate": 4.0,
+        "count": 244
+      }
+    },
+    {
+      "id": 51,
+      "title": "Sample Women'S Clothing Product 50",
+      "price": 181.5,
+      "description": "This is a new women's clothing product generated for demo purpose.",
+      "category": "women's clothing",
+      "image": "https://fakestoreapi.com/img/119abc_t.png",
+      "rating": {
+        "rate": 4.5,
+        "count": 247
+      }
+    }
+  ]
+}
